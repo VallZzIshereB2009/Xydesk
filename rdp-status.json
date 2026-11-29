@@ -1,5 +1,5 @@
 {
-  "active": true,
+  "active": false,
   "hostname": "bagas-1",
   "os": "Microsoft Windows Server 2022 Datacenter",
   "os_build": "10.0.20348",
@@ -41,11 +41,12 @@
   "akses": {
     "mode": "tailscale",
     "tailscale": {
-      "magicdns": "bagas-1.tail974dd1.ts.net.",
-      "ip": "100.104.131.94",
       "status": "ok",
-      "hostname": "Bagas-1",
-      "note": "HP/PC harus login Tailscale pada tailnet yang sama. TCP 3389 harus diizinkan ACL."
+      "note": "HP/PC harus login Tailscale pada tailnet yang sama. TCP 3389 harus diizinkan ACL.",
+      "ip": "",
+      "magicdns": "",
+      "hostname": "",
+      "funnel_addr": ""
     }
   },
   "media": {
@@ -103,5 +104,6 @@
     "errors": [],
     "public_port": false
   },
-  "heartbeat_at": "2026-11-29T00:28:43.6019171Z"
+  "heartbeat_at": "2026-11-29T00:28:43.6019171Z",
+  "stopped_at": "2026-11-29T00:30:55Z"
 }
